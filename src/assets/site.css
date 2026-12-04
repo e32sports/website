@@ -73,7 +73,9 @@ body[data-preview="true"] .preview-disclosure{display:block}
 }
 
 .signup-frame { display: block; width: 100%; border: 0; }
-.signup-card .text-link { color: var(--light-gold); text-decoration: underline; }
 
-.instagram-profile-embed { margin: 24px 0; }
-.instagram-profile-embed .instagram-media { margin: 0; }
+@media (width > 850px) {
+  .signup-card { width: calc(100% + 65px); max-width: 635px; }
+  .signup-frame { width: calc(100% + 5px); }
+}
+.signup-card .text-link { color: var(--light-gold); text-decoration: underline; }
