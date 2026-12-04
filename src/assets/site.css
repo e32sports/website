@@ -72,10 +72,10 @@ body[data-preview="true"] .preview-disclosure{display:block}
  .footer-lower{font-size:10px}
 }
 
-.signup-frame { display: block; width: 100%; border: 0; }
+.signup-frame { display: block; width: calc(100% - 20px); border: 0; }
 
 @media (width > 850px) {
-  .signup-card { width: calc(100% + 65px); max-width: 635px; }
-  .signup-frame { width: calc(100% + 5px); }
+  .signup-card { width: calc(100% + 35px); max-width: 605px; }
+  .signup-frame { width: calc(100% - 15px); }
 }
 .signup-card .text-link { color: var(--light-gold); text-decoration: underline; }
