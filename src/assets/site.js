@@ -31,7 +31,7 @@ function renderGallery(){
   card.hidden=!visible;
   if(visible)count++;
  }
- $('#gallery-status').textContent=count?`Showing ${count} ${count===1?'piece':'pieces'}. Select a Reel to watch it on Instagram.`:'No matching content. Try another show.';
+ $('#gallery-status').textContent=count?'':'No matching content. Try another show.';
 }
 filterBtns.forEach(btn=>btn.addEventListener('click',()=>{active=btn.dataset.filter;filterBtns.forEach(x=>{let on=x===btn;x.classList.toggle('is-active',on);x.setAttribute('aria-pressed',String(on))});renderGallery();}));
 renderGallery();
