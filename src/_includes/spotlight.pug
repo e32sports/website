@@ -1,0 +1,33 @@
+.hero-showcase(aria-label="E32 Sports featured content")
+  .showcase-glow
+  .showcase-overline
+    span IN THE FRAME
+    span#slide-counter.slide-counter 01 / 02
+  #spotlight.showcase-carousel(aria-label="Featured stories carousel" tabindex="0")
+    article.spotlight-slide.is-current(
+      data-desc="Hardwood: Cork — Episode 1"
+      data-image=assetPath + "hardwood-episode-one.png"
+      data-series="HARDWOOD: CORK"
+      data-title="One city. Five clubs. One season."
+    )
+      .spotlight-img-frame
+        img(src=assetPath + "hardwood-episode-one.png" alt="Hardwood: Cork — Episode 1 original thumbnail")
+    article.spotlight-slide(
+      data-desc="Unbiased — the context, stakes and stories from behind the game."
+      data-image=assetPath + "unbiased-conversation.png"
+      data-series="UNBIASED"
+      data-title="The story behind the score."
+    )
+      .spotlight-img-frame
+        img(src=assetPath + "unbiased-conversation.png" alt="Unbiased — voices from around the league original thumbnail")
+  .floating-caption
+    span#spotlight-series HARDWOOD: CORK
+    strong#spotlight-title One city. Five clubs. One season.
+    small#spotlight-desc Hardwood: Cork — Episode 1
+  .carousel-bottom
+    button#spotlight-prev.round-arrow(type="button" aria-label="Previous featured story") ←
+    button#spotlight-next.round-arrow(type="button" aria-label="Next featured story") →
+    button#spotlight-watch.showcase-open(type="button") Browse on Instagram ↗
+  .slide-dots(role="group" aria-label="Select featured story")
+    button.is-current(type="button" aria-label="Featured story 1" aria-pressed="true" data-slide="0")
+    button(type="button" aria-label="Featured story 2" aria-pressed="false" data-slide="1")

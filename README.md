@@ -12,7 +12,9 @@ Eleventy builds the static site to `_site/`. Deploy that directory as the site r
 
 ## Source design and signup
 
-- **Tally:** The signup card embeds the live Tally form from `src/_includes/tally.html`. Manage fields, text colors, and consent in Tally. Verify the form on the dark card and check that submissions include email, consent, and any selected sports.
+The Pug pages live in `src/`. The shared layout and homepage sections live in `src/_includes/`. Edit `src/_includes/spotlight.pug` to update the featured stories carousel.
+
+- **Tally:** The signup card embeds the live Tally form from `src/_includes/tally.pug`. Manage fields, text colors, and consent in Tally. Verify the form on the dark card and check that submissions include email, consent, and any selected sports.
 
 The homepage uses the supplied v6 layout, artwork, two-slide spotlight, and Instagram Reels section. The bundled privacy notice is the draft from the package.
 

@@ -1,0 +1,17 @@
+block settings
+- const assetPath = "../".repeat(page.url.split("/").filter(Boolean).length) + "assets/"
+doctype html
+html(lang="en-IE")
+  head
+    meta(charset="utf-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1")
+    meta(name="theme-color" content="#0b0a08")
+    meta(name="description" content=pageDescription)
+    meta(property="og:title" content=pageTitle)
+    meta(property="og:description" content=ogDescription)
+    meta(property="og:type" content="website")
+    title= pageTitle
+    link(rel="icon" type="image/png" href=assetPath + "e32-logo.png")
+    link(rel="stylesheet" href=assetPath + "site.css")
+  body
+    block body

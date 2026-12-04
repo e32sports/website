@@ -1,0 +1,18 @@
+---
+permalink: thanks/index.html
+---
+extends _includes/layout
+
+block settings
+  - const pageTitle = "You're on the list — E32 Sports"
+  - const pageDescription = "Thanks for joining the E32 Sports launch list. Explore our latest films, debates and stories from Irish sport."
+  - const ogDescription = pageDescription
+
+block body
+  include _includes/secondary-header
+  +secondaryHeader
+  main.shell(style="max-width:800px;padding:115px 0 160px")
+    p.section-kicker E32 SPORTS
+    h1(style="font:900 78px/.93 Impact,'Arial Narrow',sans-serif;margin:0 0 26px") YOU'RE FIRST IN.
+    p(style="font-size:18px;color:#d5cabb;line-height:1.7") Thanks for joining the E32 Sports launch list. We'll be in touch with what's next.
+    a.gold-btn(href="../#stories") Explore the stories ↗

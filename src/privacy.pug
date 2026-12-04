@@ -1,0 +1,21 @@
+---
+permalink: privacy/index.html
+---
+extends _includes/layout
+
+block settings
+  - const pageTitle = "Privacy Policy — E32 Sports"
+  - const pageDescription = "Find out how E32 Sports uses your launch list information and how to unsubscribe or request deletion."
+  - const ogDescription = pageDescription
+
+block body
+  include _includes/secondary-header
+  +secondaryHeader
+    nav.top-nav
+      a.header-join(href="../#join") Join launch list ↗
+  main.shell(style="max-width:790px;padding:85px 0 120px")
+    p.section-kicker PRIVACY
+    h1(style="font:900 76px/.95 Impact,'Arial Narrow',sans-serif;margin:0 0 25px") PRIVACY POLICY.
+    p(style="color:#ddd2bf;line-height:1.7") When you join the E32 Sports launch list, we collect your email address, the sports you choose to follow (if any), and your consent to receive updates. We use this information to send E32 Sports news and updates and to understand audience interest.
+    p(style="color:#ddd2bf;line-height:1.7") To unsubscribe from E32 Sports updates or request deletion of your personal data, email #[a(href="mailto:support@e32sports.com") support@e32sports.com]. You can withdraw your consent at any time.
+    a.gold-btn(href="../") Back to E32 Sports ↗

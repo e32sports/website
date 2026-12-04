@@ -1,0 +1,18 @@
+section#stories.stories-section(aria-labelledby="stories-heading")
+  .shell
+    .section-heading-row
+      div
+        p.section-kicker FROM E32 SPORTS,
+        h2#stories-heading HAVE A LOOK#[span .]
+      p.section-hint Films, debates and moments from E32.
+    .filter-row(role="group" aria-label="Filter stories by show")
+      button.filter-btn.is-active(type="button" aria-pressed="true" data-filter="all") All
+      button.filter-btn(type="button" aria-pressed="false" data-filter="hardwood") Hardwood: Cork
+      button.filter-btn(type="button" aria-pressed="false" data-filter="unbiased") Unbiased
+    .stories-grid
+      each reel in reels
+        include story-card
+    p#gallery-status.gallery-hint(aria-live="polite")
+    if !reels.length
+      p.gallery-hint
+        a(href="https://www.instagram.com/e32sports/reels/" target="_blank" rel="noopener noreferrer") Watch E32 Sports Reels on Instagram

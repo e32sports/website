@@ -1,0 +1,15 @@
+extends _includes/layout
+
+block settings
+  - const pageTitle = "E32 Sports — There’s more to the game."
+  - const pageDescription = "E32 Sports. There’s more to the game. Discover Hardwood: Cork, Unbiased and more. Join the free list for new releases and what comes next."
+  - const ogDescription = "Watch what we’re making. Join the free list for new releases and the first word on what comes next."
+
+block body
+  include _includes/header
+  main
+    include _includes/hero
+    include _includes/stories
+    include _includes/next
+  include _includes/footer
+  script(src=assetPath + "site.js" defer)

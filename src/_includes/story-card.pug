@@ -1,0 +1,12 @@
+a.story-card(href=reel.permalink target="_blank" rel="noopener noreferrer" data-category=reel.categories.join(" "))
+  if reel.thumbnail
+    span.poster-stage
+      img.poster-wash(alt="" aria-hidden="true" loading="lazy" src=reel.thumbnail)
+      img.poster-full(alt="" loading="lazy" src=reel.thumbnail)
+      span.play
+        svg(aria-hidden="true" viewBox="0 0 24 24")
+          path(d="m9 6 10 6-10 6z" fill="currentColor")
+  span.story-meta
+    span.series= reel.series
+    span.story-title= reel.title
+    span.view-cue(aria-hidden="true") ↗
