@@ -24,19 +24,15 @@ updateRotation();
 const instagram='https://www.instagram.com/e32sports/';
 $('#spotlight-watch').addEventListener('click',()=>window.open(instagram,'_blank','noopener,noreferrer'));
 const filterBtns=$$('.filter-btn'), cards=$$('.story-card');let active='all';
-const grid=$('#stories-grid')||$('.stories-grid');
 function renderGallery(){
- const search=($('#story-search')?.value||'').toLocaleLowerCase().trim();const order=$('#story-sort')?.value||'featured';
- let arr=cards.slice();
- if(order==='az')arr.sort((a,b)=>a.dataset.title.localeCompare(b.dataset.title));
- else if(order==='za')arr.sort((a,b)=>b.dataset.title.localeCompare(a.dataset.title));
- else arr.sort((a,b)=>Number(a.dataset.order)-Number(b.dataset.order));
- for(const card of arr)grid.append(card);
- let count=0;arr.forEach(card=>{const text=(card.dataset.title+' '+card.dataset.series).toLocaleLowerCase();let visible=(active==='all'||card.dataset.category.split(' ').includes(active))&&(!search||text.includes(search));card.hidden=!visible;if(visible)count++;});
- $('#gallery-status').textContent=count?`Showing ${count} ${count===1?'piece':'pieces'}. Select a Reel to watch it on Instagram.`:'No matching content. Try another search or show.';
+ let count=0;
+ for(const card of cards){
+  const visible=active==='all'||card.dataset.category.split(' ').includes(active);
+  card.hidden=!visible;
+  if(visible)count++;
+ }
+ $('#gallery-status').textContent=count?`Showing ${count} ${count===1?'piece':'pieces'}. Select a Reel to watch it on Instagram.`:'No matching content. Try another show.';
 }
 filterBtns.forEach(btn=>btn.addEventListener('click',()=>{active=btn.dataset.filter;filterBtns.forEach(x=>{let on=x===btn;x.classList.toggle('is-active',on);x.setAttribute('aria-pressed',String(on))});renderGallery();}));
-$('#story-search')?.addEventListener('input',renderGallery);
-$('#story-sort')?.addEventListener('change',renderGallery);
 renderGallery();
 })();
