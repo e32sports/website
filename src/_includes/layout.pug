@@ -10,8 +10,9 @@ html(lang="en-IE")
     meta(property="og:title" content=pageTitle)
     meta(property="og:description" content=ogDescription)
     meta(property="og:type" content="website")
+    meta(property="og:image" content=socialImageUrl || assetPath + "icon-512x512.png")
     title= pageTitle
-    link(rel="icon" type="image/png" href=assetPath + "e32-logo.png")
+    link(rel="icon" type="image/png" href=assetPath + "favicon.png")
     link(rel="stylesheet" href=assetPath + "site.css")
   body
     block body
